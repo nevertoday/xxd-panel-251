@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 251｜Pixel Life Archive: removes the background of a photo and rebuilds the subject as a conceptual pixel life-symbol on a regular grid — a limited number of pixel units in modular, repeating rhythms like data nodes, DNA sequences or pixel embroidery, keeping only outline, proportion, direction and relationships, the subject small and surrounded by archival white space on natural or archive paper with slight print error and grain, in a clear restrained palette of misty blue, teal, warm yellow, coral orange, soft pink and ivory from the photo, plus tiny monospace text or index numbers. Not a pixelated photo or game sprite. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-251 or asks for pixel-specimen, coded-nature or future-archaeology pixel art from a photo.",
-  "short_description": "像素生命档：把照片主体压成网格上的像素生命符号，四周是档案式留白",
+  "short_description": "白缝彩方格·数字马赛克·物种卷宗：把照片主体压成网格上的像素生命符号，四周是档案式留白",
   "zh-CN": {
-    "name": "像素生命档",
+    "name": "白缝彩方格·数字马赛克·物种卷宗",
+    "old_name": "像素生命档",
+    "open": "下半张粗纸像块标本板，主角被拼成带白缝的彩方格。旁边还配着编号和色条。",
+    "points": [
+      {
+        "title": "趴在地上的甲虫也有履历",
+        "text": "绿金龟子那张，翠绿镶金边的背甲拆成了方格。左下角标着昆虫纲，状态写「还活着」。趴在地上的甲虫配份科考履历，郑重得让人想笑。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "大字和分类表各说各的",
+        "text": "芦苇穗那张，细方格线框着浅色碎块，看着像根羽毛。大字叫它「柔光之羽」，左下却写着植物界种子穗。档案当场拆了标题的台，严肃架子就松了。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "像素画容易被看成游戏截图。格子之间留一道白缝，底下垫带纤维的粗纸，看着才像一格一格拼上去的。旁边再写上编号和类别，像真有人替它建过档。给家里那盆绿萝也做一张，照样郑重。",
+    "trick_prompt": "单一主体拼成带白缝的像素方格，提取原图限定色；印在纤维米白纸上，大面积留白，配取色卡、细十字和等宽编号。",
+    "when": "带天然纹路的近景照片就能用：一枚贝壳、一丛蕨叶、一只甲虫、几支芦苇。",
     "tagline": "把照片主体压成网格上的像素生命符号，像一件被未来保存下来的自然标本。",
     "look": "背景和杂物都删掉，主体只留轮廓、比例、方向和关系，用规则网格上有限的像素单元重新搭出来；像素按模块重复排列，局部有变化，像数据节点、DNA 序列或像素刺绣，而不是把照片打成马赛克。主体小，四周是大片干净留白，底子是天然纸或档案纸，带一点纸纹和轻微印刷误差。颜色从照片里取，收成雾蓝、青绿、暖黄、珊瑚橙、柔粉、象牙白这类清透克制的几种。旁边有几行小小的等宽字体文字或编号，像标本档案的记录。",
     "traits": ["像素档案", "生命符号", "网格模块", "极大留白", "收藏感", "等宽编号"],
