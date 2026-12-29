@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 251｜Pixel Life Archive
+# XXD Panel 251｜White-Seamed Colour Grid · Digital Mosaic · Species File
 
 **Compresses your subject into a pixel life-symbol on a grid, like a specimen kept by a future civilisation.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+The lower half is rough paper, like a specimen board. The subject is built from coloured squares with white seams. Beside it sit an ID number and a colour strip.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="A beetle on the ground has a record too"><br><strong>A beetle on the ground has a record too</strong><br>In the green scarab image, its emerald shell with gold edging is broken into squares. The lower left labels it as class Insecta, and the status says “STILL ALIVE”. A beetle on the ground gets a field-research dossier, presented with such gravity that it makes you smile.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="The headline and the taxonomy tell different stories"><br><strong>The headline and the taxonomy tell different stories</strong><br>In the reed plume image, fine square outlines frame pale fragments that look like a feather. The large title calls it “柔光之羽” (Soft Light Feather), while the lower left lists it under the plant kingdom as a seed plume. The file cuts the title down to size, and the solemn tone starts to crack.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Pixel art can easily look like a game screenshot. Leave a white seam between the squares and put them on rough, fibrous paper; then they look like separate pieces, set one by one. Add an ID number and a category beside them, as if someone really filed the subject. Make one just as ceremoniously for the pothos at home.
+
+Copy this line:
+
+> A single subject built from pixel squares with white seams; sample a limited palette from the original photo. Print on fibrous ivory paper, with plenty of open space, a colour swatch strip, fine crosshairs, and monospaced ID text.
+
+**When to use it:** Works with close-up photos that have natural texture: a shell, a cluster of fern fronds, a beetle, or a few reeds.
+
+**Formerly:** Pixel Life Archive<br>**Keywords:** Pixel archive · Life symbol · Grid modules · Vast white space · Collectible feel · Monospace numbering
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 251 prompt.
 
-- **What it looks like:** The background and clutter are removed; the subject keeps only its outline, proportion, direction and relationships, rebuilt from a limited number of pixel units on a regular grid. The pixels repeat in modules with small local variations, like data nodes, a DNA sequence or pixel embroidery, rather than a photo turned into mosaic. The subject is small, surrounded by wide clean white space on natural or archive paper with a little texture and slight print error. Colours come from the photo and are narrowed to a few clear, restrained ones such as misty blue, teal, warm yellow, coral orange, soft pink and ivory. A few lines of tiny monospace text or index numbers sit beside it like a specimen record.
-- **Keywords:** Pixel archive · Life symbol · Grid modules · Vast white space · Collectible feel · Monospace numbering
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
